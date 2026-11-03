@@ -1,0 +1,8 @@
+,Raw (baseline),PCA-95%,Fisher-k [C1],LDA projection,Hybrid [C1+C2],Hierarchical Hybrid [C1+C2+C3] (proposed)
+Logistic Regression,0.9303,0.9153,0.923,0.9464,0.9336,0.9304
+Linear SVM,0.9359,0.9123,0.9279,0.9449,0.935,0.9275
+SVM (RBF),0.9235,0.9122,0.9333,0.9505,0.9343,0.9394
+k-NN,0.8666,0.8587,0.8937,0.9509,0.9354,0.9302
+Decision Tree,0.8201,0.7297,0.8241,0.9362,0.903,0.9219
+Random Forest,0.9042,0.8537,0.8972,0.9419,0.9203,0.9238
+MLP (comparison only),0.929,0.9145,0.9253,0.9467,0.9281,0.936
