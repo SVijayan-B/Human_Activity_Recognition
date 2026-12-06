@@ -1,0 +1,8 @@
+,Raw (baseline),PCA-95%,ANOVA-k (SelectKBest),LDA projection,LDA + GravAngle
+Logistic Regression,0.9304,0.9151,0.9231,0.9467,0.9449
+Linear SVM,0.9359,0.9123,0.9278,0.9449,0.9456
+SVM (RBF),0.9235,0.9122,0.9333,0.9505,0.9497
+k-NN,0.8666,0.8587,0.8937,0.9509,0.9471
+Decision Tree,0.8201,0.7297,0.8191,0.9362,0.9288
+Random Forest,0.9052,0.8537,0.8966,0.9419,0.9343
+MLP (comparison only),0.929,0.9145,0.923,0.9475,0.9407
